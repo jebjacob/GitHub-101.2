@@ -8,3 +8,7 @@
 I edited this Markdown file.
 
 ![Image of Longhorn Logo](https://upload.wikimedia.org/wikipedia/commons/3/31/LongHorns.png?20191114200410)
+
+``` javascript
+var myVar = "Hello, world!";
+```
