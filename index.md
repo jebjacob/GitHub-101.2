@@ -12,3 +12,8 @@ I edited this Markdown file.
 ``` javascript
 var myVar = "Hello, world!";
 ```
+
+# Task List
+- [X] Task 1
+- [ ] Task 2
+- [ ] Task 3
